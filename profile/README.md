@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://netz.ac/wp-content/uploads/2024/06/logo4kreis.png" alt="Netz.ac Logo" width="150">
+  <img src="https://netz.ac/logo-normal-transparent.png" alt="Netz.ac Logo" width="150">
 </p>
 
 ## About Us
